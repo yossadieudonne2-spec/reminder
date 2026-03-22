@@ -44,7 +44,7 @@ const menu = [
   "Settings",
 ];
 
-function SectionTitle({ eyebrow, title, desc }) {
+function SectionTitle({ eyebrow, title, desc }: { eyebrow: string; title: string; desc: string }) {
   return (
     <div className="space-y-2">
       <div className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">{eyebrow}</div>
@@ -54,7 +54,7 @@ function SectionTitle({ eyebrow, title, desc }) {
   );
 }
 
-function WireCard({ title, subtitle, children, right }) {
+function WireCard({ title, subtitle, children, right }: { title: string; subtitle?: string; children: React.ReactNode; right?: React.ReactNode }) {
   return (
     <Card className="rounded-2xl shadow-sm border-slate-200">
       <CardHeader className="flex flex-row items-start justify-between gap-4 space-y-0">

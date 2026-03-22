@@ -1,5 +1,5 @@
 import Prototype from "./prototype";
 
-export default function Page() {
+export default function Home() {
   return <Prototype />;
 }

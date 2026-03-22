@@ -69,10 +69,10 @@ function WireCard({ title, subtitle, children, right }: { title: string; subtitl
   );
 }
 
-function MiniList({ items }) {
+function MiniList({ items }: { items: string[] }) {
   return (
     <div className="space-y-2">
-      {items.map((item, i) => (
+      {items.map((item: string, i: number) => (
         <div key={i} className="flex items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm">
           <span className="text-slate-700">{item}</span>
           <ChevronRight className="h-4 w-4 text-slate-400" />
